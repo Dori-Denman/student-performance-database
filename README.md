@@ -19,9 +19,8 @@ Kaggle student academic performance dataset (flat/denormalized CSV format).
 - An ERD documenting entities, attributes, and relationships, revised to satisfy course requirements
 
 ## Files
-- `ddl.sql` — Table creation scripts (schema definition, constraints)
-- `dml.sql` — Data population scripts
-- `erd.png` / `erd.pdf` — Entity-relationship diagram
+- `ddl_dml.sql` - Table creation scripts (schema definition, constraints) and Data population scripts
+- `erd.png` — Entity-relationship diagram
 - `README.md` — This file
 
 ## Tools
